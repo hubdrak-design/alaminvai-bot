@@ -47,7 +47,7 @@ CHANNELS = [
 REG_LINK = 'https://cutt.ly/6yGurt9T'
 PRIMEBD_LINK = 'https://primebdx.com/register?ref=PBMDJ9T'
 FB_LINK = 'https://www.facebook.com/share/1Ai8TCyoWX/'
-TELEGRAPH_LINK = 'https://telegra.ph/YOUR-PAGE-LINK'  # <-- এখানে আপনার Telegra.ph লিংকটি বসান
+TELEGRAPH_LINK = 'https://telegra.ph/AlaminVai-20--%E0%A6%85%E0%A6%AB%E0%A6%B8%E0%A7%9F%E0%A6%B2-%E0%A6%86%E0%A6%B0%E0%A6%A8-%E0%A6%AA%E0%A6%B2%E0%A6%AF%E0%A6%9F%E0%A6%AB%E0%A6%B0%E0%A6%AE-12-28'  # <-- এখানে আপনার Telegra.ph লিংকটি বসান
 
 DEFAULT_TASK_REWARD = 100
 DEFAULT_REFER_BONUS = 48
